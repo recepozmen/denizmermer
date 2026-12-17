@@ -1,0 +1,33 @@
+{
+  "_module.esm-BHEiUazM.js": {
+    "file": "assets/module.esm-BHEiUazM.js",
+    "name": "module.esm"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-D8fpbwtH.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/admin.js": {
+    "file": "assets/admin-CUgpYnZU.js",
+    "name": "admin",
+    "src": "resources/js/admin.js",
+    "isEntry": true,
+    "imports": [
+      "_module.esm-BHEiUazM.js"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-CaL01FU4.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "_module.esm-BHEiUazM.js"
+    ]
+  }
+}

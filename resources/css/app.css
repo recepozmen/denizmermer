@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --color-brand-gold: var(--site-primary-color, #C49A22);
+    --color-brand-gold-dark: #A68118;
+    --color-brand-gold-light: #D9B44A;
+    --color-brand-bg: var(--site-bg-color, #FFFFFF);
+    --color-brand-surface: var(--site-surface-color, #F5F4F0);
+    --color-brand-ink: var(--site-text-color, #222222);
+    --color-brand-muted: #666666;
+    --color-brand-border: #E5E3DC;
+
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        color: var(--site-text-color, #222222);
+        background-color: var(--site-bg-color, #FFFFFF);
+    }
+
+    body {
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+.font-display {
+    font-family: var(--font-serif);
+}
+
+.transition-smooth {
+    transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Subtle architectural line divider */
+.gold-rule {
+    width: 48px;
+    height: 2px;
+    background-color: var(--site-primary-color, #C49A22);
+}
+
+/* Admin scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #F5F4F0;
+}
+::-webkit-scrollbar-thumb {
+    background: #CFCBC0;
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #C49A22;
+}
+
+.admin-sidebar { transform:translateX(-100%); visibility:hidden; } .admin-sidebar.is-open { transform:translateX(0); visibility:visible; transition:transform .18s ease; } @media(min-width:1024px){.admin-sidebar{transform:none;visibility:visible;}} .admin-shell .overflow-x-auto > table{min-width:620px;} .admin-shell table th,.admin-shell table td.text-right{white-space:nowrap;} .admin-shell input,.admin-shell select,.admin-shell textarea{min-width:0;}
